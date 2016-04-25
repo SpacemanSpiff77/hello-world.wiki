@@ -3,7 +3,9 @@ Welcome to the hello-world wiki!
 First use for wiki will be for training...move to separate resource page later.
 
 [CiscoLive](http://ciscolive.com)
+
 [newthinktank.com](newthinktank.com)
+
 [https://www.codecademy.com/](https://www.codecademy.com/)
 
 Certifications:
