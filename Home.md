@@ -5,6 +5,7 @@ First use for wiki will be for training...move to separate resource page later.
 [Ask OpenStack](https://ask.openstack.org/en/questions/scope:followed/sort:activity-desc/page:1/)
 #scientific-wg
 [Scientific Working Group](https://etherpad.openstack.org/p/scientific-wg)
+
 [Etherpads](https://wiki.openstack.org/wiki/Design_Summit/Liberty/Etherpads)
 
 **Training:**
