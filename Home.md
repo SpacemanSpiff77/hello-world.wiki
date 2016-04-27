@@ -12,7 +12,7 @@ First use for wiki will be for training...move to separate resource page later.
 
 [CiscoLive](http://ciscolive.com)
 
-[newthinktank.com](newthinktank.com)
+[newthinktank.com](http://newthinktank.com)
 
 [https://www.codecademy.com/](https://www.codecademy.com/)
 
