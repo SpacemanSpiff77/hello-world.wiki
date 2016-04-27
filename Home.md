@@ -16,7 +16,7 @@ First use for wiki will be for training...move to separate resource page later.
 
 [https://www.codecademy.com/](https://www.codecademy.com/)
 
-[Deploying to Ubutu](http://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/1-x/openstack/b_ACI_with_OpenStack_OpFlex_Deployment_Guide_for_Ubuntu.html)
+[Deploying to Ubuntu](http://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/1-x/openstack/b_ACI_with_OpenStack_OpFlex_Deployment_Guide_for_Ubuntu.html)
 
 [Deployment to Redhat](http://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/1-x/openstack/b_ACI_with_OpenStack_OpFlex_Deployment_Guide_for_Red_Hat.html)
 
