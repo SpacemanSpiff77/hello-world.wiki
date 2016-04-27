@@ -11,7 +11,8 @@ WebEx: https://meetings.webex.com/collabs/meetings/join?uuid=M0KKZ7N2BFGOV5DMTGN
 
 Phone: +1-415-655-0001 (Access code: 190 042 215)
 
-IRC: chat.freenode.net #opendaylight-users
+IRC: https://webchat.freenode.net/
+ #opendaylight-users
 
 Next Meeting:
 The next meeting will be held on Thursday, May 19th, 2016 at 8:00am Pacific Time.
