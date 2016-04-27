@@ -2,6 +2,16 @@ First use for wiki will be for training...move to separate resource page later.
 
 **Forum Links:**
 
+[Opendaylight Advisory Group](https://wiki.opendaylight.org/view/OpenDaylight_Advisory_Group:Main)
+
+Logistics
+Unless otherwise noted regular meetings are held at 8:00am Pacific Time, 11:00am Eastern Time, on the third Thursday of each month.
+WebEx: https://meetings.webex.com/collabs/meetings/join?uuid=M0KKZ7N2BFGOV5DMTGNLU0I048-9VIB
+Phone: +1-415-655-0001 (Access code: 190 042 215)
+IRC: chat.freenode.net #opendaylight-users
+Next Meeting
+The next meeting will be held on Thursday, May 19th, 2016 at 8:00am Pacific Time.
+
 [Ask OpenStack](https://ask.openstack.org/en/questions/scope:followed/sort:activity-desc/page:1/)
 #scientific-wg
 [Scientific Working Group](https://etherpad.openstack.org/p/scientific-wg)
@@ -53,5 +63,4 @@ Month 5 - DevOps & Network Automation
 Month 6 - SDN/NFV use Case: Cloud based managed services
 
 Beyond - other SDN use cases, services, assurance, noSQL, ect.
-
 
