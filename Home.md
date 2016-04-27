@@ -50,6 +50,6 @@ Month 4 - Python Programming for Network Engineer
 Month 5 - DevOps & Network Automation
 Month 6 - SDN/NFV use Case: Cloud based managed services
 
-Beyong - other SDN use cases, services, assurance, noSQL, ect.
+Beyond - other SDN use cases, services, assurance, noSQL, ect.
 
 
