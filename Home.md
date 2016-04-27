@@ -1,5 +1,8 @@
 First use for wiki will be for training...move to separate resource page later.
 
+DFW Meeting:
+http://www.meetup.com/OpenStack-DFW/
+
 **Forum Links:**
 
 [Opendaylight Advisory Group](https://wiki.opendaylight.org/view/OpenDaylight_Advisory_Group:Main)
