@@ -3,8 +3,8 @@ First use for wiki will be for training...move to separate resource page later.
 **Forum Links:**
 
 [Ask OpenStack](https://ask.openstack.org/en/questions/scope:followed/sort:activity-desc/page:1/)
-[Scientific Working Group](https://etherpad.openstack.org/p/scientific-wg)
 #scientific-wg
+[Scientific Working Group](https://etherpad.openstack.org/p/scientific-wg)
 
 **Training:**
 
