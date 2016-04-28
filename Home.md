@@ -28,7 +28,9 @@ The next meeting will be held on Thursday, May 19th, 2016 at 8:00am Pacific Time
 
 **Training:**
 
-[NETCONF/YANG](https://www.brighttalk.com/webcast/10303/105957)
+[NETCONF/YANG on Brighttalk.com](https://www.brighttalk.com/webcast/10303/105957)
+
+[Yang-central](http://www.yang-central.org/twiki/bin/view/Main/YangDocuments)
 
 [CiscoLive](http://ciscolive.com)
 
