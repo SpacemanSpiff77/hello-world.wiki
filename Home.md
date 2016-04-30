@@ -5,6 +5,9 @@ http://www.meetup.com/OpenStack-DFW/
 
 **Forum Links:**
 
+www.openstack.com/community
+
+
 [Opendaylight Advisory Group](https://wiki.opendaylight.org/view/OpenDaylight_Advisory_Group:Main)
 
 Logistics
