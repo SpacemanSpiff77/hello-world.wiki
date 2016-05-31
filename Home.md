@@ -13,6 +13,8 @@ http://www.meetup.com/OpenStack-DFW/
 
 [Opendaylight Advisory Group](https://wiki.opendaylight.org/view/OpenDaylight_Advisory_Group:Main)
 
+[https://freenode.net/](https://freenode.net/)
+
 ----------------------------------------------------------
 
 
