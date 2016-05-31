@@ -30,7 +30,8 @@ Next Meeting:
 The next meeting will be held on Thursday, May 19th, 2016 at 8:00am Pacific Time.
 
 [Ask OpenStack](https://ask.openstack.org/en/questions/scope:followed/sort:activity-desc/page:1/)
-#scientific-wg
+
+# scientific-wg
 [Scientific Working Group](https://etherpad.openstack.org/p/scientific-wg)
 
 [Etherpads](https://wiki.openstack.org/wiki/Design_Summit/Liberty/Etherpads)
