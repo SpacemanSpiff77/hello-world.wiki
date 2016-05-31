@@ -1,6 +1,4 @@
-First use for wiki will be for training...move to separate resource page later.
-
-Good one: ended at 17 minutes.....: https://www.ciscolive.com/online/connect/flowPlayerRedirect.ww
+watch again: ended at 17 minutes.....: https://www.ciscolive.com/online/connect/flowPlayerRedirect.ww
 
 DFW Meeting:
 http://www.meetup.com/OpenStack-DFW/
