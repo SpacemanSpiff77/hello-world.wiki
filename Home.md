@@ -37,7 +37,7 @@ The next meeting will be held on Thursday, May 19th, 2016 at 8:00am Pacific Time
 
 [Etherpads](https://wiki.openstack.org/wiki/Design_Summit/Liberty/Etherpads)
 
-**Training:**
+# **Training:**
 
 [NETCONF/YANG on Brighttalk.com](https://www.brighttalk.com/webcast/10303/105957)
 
@@ -57,7 +57,7 @@ The next meeting will be held on Thursday, May 19th, 2016 at 8:00am Pacific Time
 
 
 
-Certifications:
+## Certifications:
 OIf ($150)
 Cisco
 
@@ -69,15 +69,16 @@ Netconf/Yang
 CD/CI
 Puppet
 
-Better Understand:
+## Better Understand:
 DevOps
 Daylight
 
-Software to learn:
+## Software to learn:
 Openstack
+Opendaylight
 Linux
 
-Linear Training Plan (Theory)
+## Linear Training Plan (Theory)
 Month 1 - Network & Data Center Visualization
 Month 2 - Linux for Network Engineer
 Month 3 - OpenStack Certified Professional
