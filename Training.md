@@ -57,8 +57,11 @@ The next meeting will be held on Thursday, May 19th, 2016 at 8:00am Pacific Time
 
 
 ## Certifications:
-OIf ($150)
-Cisco
+Cisco  [https://learningnetwork.cisco.com/community/certifications/network-programmability](https://learningnetwork.cisco.com/community/certifications/network-programmability)
+
+OIf ($150) [https://www.opennetworking.org/certification/skills](https://www.opennetworking.org/certification/skills)
+
+SDN Warrior [http://www.himawan.nu/2015/11/journey-to-become-sdn-warrior.html](http://www.himawan.nu/2015/11/journey-to-become-sdn-warrior.html)
 
 Languages to learn:
 Python
