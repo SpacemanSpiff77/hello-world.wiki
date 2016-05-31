@@ -8,8 +8,7 @@ http://www.meetup.com/OpenStack-DFW/
 **Forum Links:**
 
 www.openstack.com/community
-
-
+[https://wiki.opnfv.org/](https://wiki.opnfv.org/)
 [Opendaylight Advisory Group](https://wiki.opendaylight.org/view/OpenDaylight_Advisory_Group:Main)
 
 Logistics
@@ -80,4 +79,3 @@ Month 5 - DevOps & Network Automation
 Month 6 - SDN/NFV use Case: Cloud based managed services
 
 Beyond - other SDN use cases, services, assurance, noSQL, ect.
-
