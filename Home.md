@@ -13,6 +13,9 @@ http://www.meetup.com/OpenStack-DFW/
 
 [Opendaylight Advisory Group](https://wiki.opendaylight.org/view/OpenDaylight_Advisory_Group:Main)
 
+----------------------------------------------------------
+
+
 Logistics
 Unless otherwise noted regular meetings are held at 8:00am Pacific Time, 11:00am Eastern Time, on the third Thursday of each month.
 
